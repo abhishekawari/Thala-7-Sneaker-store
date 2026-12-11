@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart - Thala 7</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+
+        <div class="logo">
+            <h2>THALA <span>7</span></h2>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product.html">Shop</a>
+            <a href="product.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="payment.html">Checkout</a>
+        </nav>
+
+        <div class="header-icons">
+            <span>🔍</span>
+            <a href="cart.html">🛒</a>
+            <span>👤</span>
+        </div>
+
+    </header>
+
+
+    <!-- Cart Section -->
+    <section class="cart-container">
+
+        <h1>Shopping Cart</h1>
+
+        <p class="cart-subtitle">
+            Home / Shopping Cart
+        </p>
+
+
+        <!-- Cart Product -->
+        <div class="cart-content">
+
+            <div class="cart-items">
+
+                <h2>Your Items</h2>
+
+                <div class="cart-product">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+                    alt="Sneaker">
+
+                    <div class="cart-product-details">
+
+                        <h3>Seven Premium Sneakers</h3>
+
+                        <p>Sports Shoes - Red</p>
+
+                        <h3>₹1,334</h3>
+
+                        <label for="cart-quantity">
+                            Quantity:
+                        </label>
+
+                        <select id="cart-quantity">
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                        </select>
+
+                        <br><br>
+
+                        <a href="product.html">
+                            Remove Item
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Order Summary -->
+            <div class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>₹1,334</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>₹50</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Tax (5%)</span>
+                    <span>₹66.70</span>
+                </div>
+
+                <hr>
+
+                <div class="coupon">
+
+                    <h3>Apply Coupon</h3>
+
+                    <input
+                    type="text"
+                    placeholder="Enter Coupon Code">
+
+                    <button type="button">
+                        Apply
+                    </button>
+
+                </div>
+
+                <hr>
+
+                <div class="summary-row total">
+
+                    <span>Total</span>
+
+                    <span>₹1,450.70</span>
+
+                </div>
+
+                <a href="payment.html" class="btn">
+                    Proceed to Checkout →
+                </a>
+
+                <p class="secure">
+                    🔒 Secure Checkout
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Continue Shopping -->
+    <section class="continue-shopping">
+
+        <a href="product.html" class="btn">
+            ← Continue Shopping
+        </a>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 THALA 7 Sneaker Store |
+            All Rights Reserved
+        </p>
+
+    </footer>
+
+</body>
+</html>
